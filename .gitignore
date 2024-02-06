@@ -3,6 +3,7 @@
 *.csv
 *.dump
 logs*
+*.swp
 
 __pycache__
 /benchmarks/discourse
