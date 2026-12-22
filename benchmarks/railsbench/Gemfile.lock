@@ -63,8 +63,6 @@ GEM
     builder (3.2.4)
     concurrent-ruby (1.2.2)
     crass (1.0.6)
-    digest (3.1.1)
-    digest (3.1.1-java)
     erubi (1.10.0)
     globalid (1.1.0)
       activesupport (>= 5.0)
@@ -82,20 +80,9 @@ GEM
     marcel (1.0.1)
     method_source (1.0.0)
     mini_mime (1.1.0)
+    mini_portile2 (2.8.9)
     minitest (5.17.0)
     mutex_m (0.2.0)
-    net-imap (0.2.3)
-      digest
-      net-protocol
-      strscan
-    net-pop (0.1.2)
-      net-protocol
-    net-protocol (0.2.1)
-      timeout
-    net-smtp (0.2.2)
-      digest
-      net-protocol
-      timeout
     nokogiri (1.15.0-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.15.0-java)
@@ -131,14 +118,12 @@ GEM
       actionpack (>= 4.0)
       activesupport (>= 4.0)
       sprockets (>= 3.0.0)
-    sqlite3 (1.4.2)
+    sqlite3 (1.7.3)
+      mini_portile2 (~> 2.8.0)
     stackprof (0.2.17)
-    strscan (3.0.5)
-    strscan (3.0.5-java)
     thor (1.2.1)
     thread_safe (0.3.6)
     thread_safe (0.3.6-java)
-    timeout (0.3.1)
     tzinfo (1.2.11)
       thread_safe (~> 0.1)
     tzinfo-data (1.2021.5)
@@ -150,6 +135,7 @@ PLATFORMS
   arm64-darwin-21
   arm64-darwin-22
   arm64-darwin-23
+  arm64-darwin-24
   universal-java-11
   x86_64-darwin-20
   x86_64-linux
@@ -170,13 +156,10 @@ DEPENDENCIES
   bigdecimal
   jbuilder (~> 2.7)
   mutex_m
-  net-imap (~> 0.2.1)
-  net-pop (~> 0.1.1)
-  net-smtp (~> 0.2.1)
   psych (~> 3.3.2)
   railties (~> 6.0.3, >= 6.0.3.6)
   sprockets-rails (= 3.2.2)
-  sqlite3 (~> 1.4)
+  sqlite3 (~> 1.7.3)
   stackprof
   tzinfo-data
   webrick (~> 1.7.0)
