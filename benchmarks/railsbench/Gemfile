@@ -25,7 +25,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
   actiontext activejob activemodel activerecord
   activestorage activesupport railties
 ].each do |rails_gem|
-  gem rails_gem, '~> 6.0.3', '>= 6.0.3.6'
+  gem rails_gem, "~> 6.1.4", ">= 6.1.4.1"
 end
 
 gem 'sprockets-rails', '3.2.2'
@@ -33,7 +33,7 @@ gem 'sprockets-rails', '3.2.2'
 gem 'stackprof', platforms: :mri
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", "~> 1.7.3", platform: :ruby, force_ruby_platform: true
-gem 'activerecord-jdbcsqlite3-adapter', '~> 60.4', platform: :jruby
+gem 'activerecord-jdbcsqlite3-adapter', '~> 61', platform: :jruby
 # Use webrick for the web server since it's easy to install.
 # The web server is not used during the benchmark.
 gem 'webrick', '~> 1.7.0'
